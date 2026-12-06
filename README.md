@@ -24,6 +24,20 @@ commands).
 
 Currently hosted on Wispbyte (free plan).
 
+## Make your own version
+
+This project is open source under the **MIT License** (see `LICENSE`) — you're
+free to copy it, change it, and run your own version, as long as you keep the
+copyright and license notice with it.
+
+To use it on your own server, change the two channel IDs at the top of
+`bot.py` to your own channels:
+
+- `WELCOME_CHANNEL_ID` — where join welcomes are posted
+- `STAFF_LOG_CHANNEL_ID` — where moderation actions are logged
+
+SlapBot was originally created by **Lucas (cann_gt)** for Slap Hut VR.
+
 ## Setup in the Discord Developer Portal
 
 1. Open your application > **Bot**
